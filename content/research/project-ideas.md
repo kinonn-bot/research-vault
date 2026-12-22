@@ -11,6 +11,14 @@ This is the canonical hub for project ideas. Every discussion of a new project i
 
 ## How to add an idea
 
+**Before adding anything, dedupe-check (mandatory):**
+
+1. Read this entire note — every entry under Ideas, plus the Related notes.
+2. Judge similarity by substance, not wording: same core build, same purpose, or same components means the same idea, even if the name differs.
+3. **If a similar idea exists:** do not create a duplicate. Update the existing entry instead — add the new detail, bump its date, and note the merge.
+4. **Only if nothing similar exists:** append a new entry, newest first.
+5. Also scan the Related notes when the candidate idea could already be covered there.
+
 Append one entry per idea, newest first:
 
 ### [Idea name] — YYYY-MM-DD

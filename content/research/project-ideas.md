@@ -37,4 +37,10 @@ Append one entry per idea, newest first:
 
 ## Ideas
 
-_No ideas logged yet. The next project idea discussed gets entered here._
+### Two-Wheel Self-Balancing Robot — 2026-12-23
+
+- **What:** Two-wheeled mobile robot that stays upright on its own via closed-loop balance control (inverted-pendulum control).
+- **Why:** Classic control-theory build — PID tuning, IMU sensor fusion, and motor control in one compact project.
+- **Core parts:** 2× geared DC/stepper motors with encoders + motor drivers, IMU (MPU6050-class gyro/accelerometer), microcontroller (ESP32/Arduino-class), battery pack, 3D-printed chassis.
+- **Status:** idea
+- **Notes:** Dedupe-checked 2026-12-23 — no similar entry existed. Closest catalog item is the quadruped robot in [[mechanical-microcontroller-projects]] (IMU balance + gait control) — different build and purpose. Open questions: motor type (geared DC vs stepper), controller board, and whether wheel/encoder resolution is enough for stable PID tuning.

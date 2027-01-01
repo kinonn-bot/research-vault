@@ -6,65 +6,65 @@
       <description>Last 10 notes on Research Vault</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>us-lab</title>
-    <link>https://kinonn-bot.github.io/research-vault/tags/us-lab</link>
-    <guid>https://kinonn-bot.github.io/research-vault/tags/us-lab</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 01 Jan 2027 18:03:35 GMT</pubDate>
-  </item><item>
-    <title>image-text-to-text</title>
-    <link>https://kinonn-bot.github.io/research-vault/tags/image-text-to-text</link>
-    <guid>https://kinonn-bot.github.io/research-vault/tags/image-text-to-text</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 01 Jan 2027 18:03:35 GMT</pubDate>
-  </item><item>
-    <title>distill</title>
-    <link>https://kinonn-bot.github.io/research-vault/tags/distill</link>
-    <guid>https://kinonn-bot.github.io/research-vault/tags/distill</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 01 Jan 2027 18:03:35 GMT</pubDate>
-  </item><item>
-    <title>rl</title>
-    <link>https://kinonn-bot.github.io/research-vault/tags/rl</link>
-    <guid>https://kinonn-bot.github.io/research-vault/tags/rl</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 01 Jan 2027 18:03:35 GMT</pubDate>
-  </item><item>
-    <title>olmo3</title>
-    <link>https://kinonn-bot.github.io/research-vault/tags/olmo3</link>
-    <guid>https://kinonn-bot.github.io/research-vault/tags/olmo3</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 01 Jan 2027 18:03:35 GMT</pubDate>
-  </item><item>
-    <title>7b</title>
-    <link>https://kinonn-bot.github.io/research-vault/tags/7b</link>
-    <guid>https://kinonn-bot.github.io/research-vault/tags/7b</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 01 Jan 2027 18:03:35 GMT</pubDate>
-  </item><item>
-    <title>chat-template</title>
-    <link>https://kinonn-bot.github.io/research-vault/tags/chat-template</link>
-    <guid>https://kinonn-bot.github.io/research-vault/tags/chat-template</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 01 Jan 2027 18:03:35 GMT</pubDate>
-  </item><item>
-    <title>baidu</title>
-    <link>https://kinonn-bot.github.io/research-vault/tags/baidu</link>
-    <guid>https://kinonn-bot.github.io/research-vault/tags/baidu</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 01 Jan 2027 18:03:35 GMT</pubDate>
-  </item><item>
     <title>ocr</title>
     <link>https://kinonn-bot.github.io/research-vault/tags/ocr</link>
     <guid>https://kinonn-bot.github.io/research-vault/tags/ocr</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 01 Jan 2027 18:03:35 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 20:07:12 GMT</pubDate>
   </item><item>
     <title>document-parsing</title>
     <link>https://kinonn-bot.github.io/research-vault/tags/document-parsing</link>
     <guid>https://kinonn-bot.github.io/research-vault/tags/document-parsing</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 01 Jan 2027 18:03:35 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 20:07:12 GMT</pubDate>
+  </item><item>
+    <title>pdf-parsing</title>
+    <link>https://kinonn-bot.github.io/research-vault/tags/pdf-parsing</link>
+    <guid>https://kinonn-bot.github.io/research-vault/tags/pdf-parsing</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 01 Jan 2027 20:07:12 GMT</pubDate>
+  </item><item>
+    <title>deepseek-v2</title>
+    <link>https://kinonn-bot.github.io/research-vault/tags/deepseek-v2</link>
+    <guid>https://kinonn-bot.github.io/research-vault/tags/deepseek-v2</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 01 Jan 2027 20:07:12 GMT</pubDate>
+  </item><item>
+    <title>custom-code</title>
+    <link>https://kinonn-bot.github.io/research-vault/tags/custom-code</link>
+    <guid>https://kinonn-bot.github.io/research-vault/tags/custom-code</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 01 Jan 2027 20:07:12 GMT</pubDate>
+  </item><item>
+    <title>token-efficient</title>
+    <link>https://kinonn-bot.github.io/research-vault/tags/token-efficient</link>
+    <guid>https://kinonn-bot.github.io/research-vault/tags/token-efficient</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 01 Jan 2027 20:07:12 GMT</pubDate>
+  </item><item>
+    <title>finetune</title>
+    <link>https://kinonn-bot.github.io/research-vault/tags/finetune</link>
+    <guid>https://kinonn-bot.github.io/research-vault/tags/finetune</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 01 Jan 2027 20:07:12 GMT</pubDate>
+  </item><item>
+    <title>pi-harness</title>
+    <link>https://kinonn-bot.github.io/research-vault/tags/pi-harness</link>
+    <guid>https://kinonn-bot.github.io/research-vault/tags/pi-harness</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 01 Jan 2027 20:07:12 GMT</pubDate>
+  </item><item>
+    <title>terminal-bench</title>
+    <link>https://kinonn-bot.github.io/research-vault/tags/terminal-bench</link>
+    <guid>https://kinonn-bot.github.io/research-vault/tags/terminal-bench</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 01 Jan 2027 20:07:12 GMT</pubDate>
+  </item><item>
+    <title>foundation-model</title>
+    <link>https://kinonn-bot.github.io/research-vault/tags/foundation-model</link>
+    <guid>https://kinonn-bot.github.io/research-vault/tags/foundation-model</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 01 Jan 2027 20:07:12 GMT</pubDate>
   </item>
     </channel>
   </rss>
